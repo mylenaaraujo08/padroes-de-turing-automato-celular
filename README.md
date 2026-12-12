@@ -86,16 +86,16 @@ Eles são criados por `experiments.py coarse` e `experiments.py reference`.
 
 ## Referências
 
-. Castets, V., Dulos, E., Boissonade, J. & De Kepper, P. Experimental evidence of a sustained standing Turing-type nonequilibrium chemical pattern. *Phys. Rev. Lett.* 64, 2953–2956 (1990).
-. Gray, P. & Scott, S. K. Autocatalytic reactions in the isothermal, continuous stirred tank reactor: oscillations and instabilities in the system A + 2B → 3B; B → C. *Chem. Eng. Sci.* 39, 1087–1097 (1984).
-. Gierer, A. & Meinhardt, H. A theory of biological pattern formation. *Kybernetik* 12, 30–39 (1972).
-. Kondo, S. & Asai, R. A reaction–diffusion wave on the skin of the marine angelfish *Pomacanthus*. *Nature* 376, 765–768 (1995).
-. Kondo, S. & Miura, T. Reaction-diffusion model as a framework for understanding biological pattern formation. *Science* 329, 1616–1620 (2010). 
-. Lengyel, I. & Epstein, I. R. Modeling of Turing structures in the chlorite–iodide–malonic acid–starch reaction system. *Science* 251, 650–652 (1991).
-. Murray, J. D. *Mathematical Biology II: Spatial Models and Biomedical Applications*. 3rd ed. Springer (2003).
-. Pearson, J. E. Complex patterns in a simple system. *Science* 261, 189–192 (1993).
-. Schiff, J. L. *Cellular Automata: A Discrete View of the World*. Wiley (2007).
-. Sick, S., Reinker, S., Timmer, J. & Schlake, T. WNT and DKK determine hair follicle spacing through a reaction-diffusion mechanism. *Science* 314, 1447–1450 (2006). 
-. Toffoli, T. & Margolus, N. *Cellular Automata Machines: A New Environment for Modeling*. MIT Press (1987).
-. Turing, A. M. The chemical basis of morphogenesis. *Philos. Trans. R. Soc. Lond. B* 237, 37–72 (1952).
-. Young, D. A. A local activator-inhibitor model of vertebrate skin patterns. *Math. Biosci.* 72, 51–58 (1984).
+- Castets, V., Dulos, E., Boissonade, J. & De Kepper, P. Experimental evidence of a sustained standing Turing-type nonequilibrium chemical pattern. *Phys. Rev. Lett.* 64, 2953–2956 (1990).
+- Gray, P. & Scott, S. K. Autocatalytic reactions in the isothermal, continuous stirred tank reactor: oscillations and instabilities in the system A + 2B → 3B; B → C. *Chem. Eng. Sci.* 39, 1087–1097 (1984).
+- Gierer, A. & Meinhardt, H. A theory of biological pattern formation. *Kybernetik* 12, 30–39 (1972).
+- Kondo, S. & Asai, R. A reaction–diffusion wave on the skin of the marine angelfish *Pomacanthus*. *Nature* 376, 765–768 (1995).
+- Kondo, S. & Miura, T. Reaction-diffusion model as a framework for understanding biological pattern formation. *Science* 329, 1616–1620 (2010). 
+- Lengyel, I. & Epstein, I. R. Modeling of Turing structures in the chlorite–iodide–malonic acid–starch reaction system. *Science* 251, 650–652 (1991).
+- Murray, J. D. *Mathematical Biology II: Spatial Models and Biomedical Applications*. 3rd ed. Springer (2003).
+- Pearson, J. E. Complex patterns in a simple system. *Science* 261, 189–192 (1993).
+- Schiff, J. L. *Cellular Automata: A Discrete View of the World*. Wiley (2007).
+- Sick, S., Reinker, S., Timmer, J. & Schlake, T. WNT and DKK determine hair follicle spacing through a reaction-diffusion mechanism. *Science* 314, 1447–1450 (2006). 
+- Toffoli, T. & Margolus, N. *Cellular Automata Machines: A New Environment for Modeling*. MIT Press (1987).
+- Turing, A. M. The chemical basis of morphogenesis. *Philos. Trans. R. Soc. Lond. B* 237, 37–72 (1952).
+- Young, D. A. A local activator-inhibitor model of vertebrate skin patterns. *Math. Biosci.* 72, 51–58 (1984).
